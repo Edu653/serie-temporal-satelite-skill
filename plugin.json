@@ -1,0 +1,13 @@
+{
+  "name": "sensoriamento-remoto",
+  "displayName": "Sensoriamento Remoto & Séries Temporais",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "description": "Geração automatizada e auditada de séries temporais de satélite (Landsat MSS 1972-1983, Landsat 5/7/8/9 C2 L2 1984-presente e Sentinel-2 L2A 2017-presente) via catálogos STAC públicos, sem chave de API, pronta para laudos ambientais, PRODES e QGIS.",
+  "author": "Eduardo Mota",
+  "suggestedPrompts": [
+    "Gere a série histórica completa de satélite (1972 até hoje) para o imóvel deste KML com foco em supressão de vegetação.",
+    "Monte a linha do tempo Landsat + Sentinel-2 comparando antes e depois de 22/07/2008 e das datas do shapefile PRODES.",
+    "Audite as áreas reais dos polígonos PRODES recortados e gere pranchas RGB, falsa-cor SWIR e NDVI prontas para o laudo."
+  ]
+}
