@@ -5,6 +5,8 @@
   "logo": "assets/logo.png",
   "description": "Geração automatizada e auditada de séries temporais de satélite (Landsat MSS 1972-1983, Landsat 5/7/8/9 C2 L2 1984-presente e Sentinel-2 L2A 2017-presente) via catálogos STAC públicos, sem chave de API, pronta para laudos ambientais, PRODES e QGIS.",
   "author": "Eduardo Mota",
+  "homepage": "https://github.com/Edu653/serie-temporal-satelite-skill",
+  "repository": "https://github.com/Edu653/serie-temporal-satelite-skill",
   "suggestedPrompts": [
     "Gere a série histórica completa de satélite (1972 até hoje) para o imóvel deste KML com foco em supressão de vegetação.",
     "Monte a linha do tempo Landsat + Sentinel-2 comparando antes e depois de 22/07/2008 e das datas do shapefile PRODES.",
